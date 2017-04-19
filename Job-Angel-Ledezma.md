@@ -1,13 +1,20 @@
 ## Week 1: (17/04/2017 - 21/04/2017)
 ### FEITO:
-* **Reading articles** about the formulation of FD in robotics.
-* **HyL model equations in Maple**: I use the Maple in order to obtain the forward dynamics equations of the HyL.
-* **HyL model using the _Spatial vectors and dynamics software_ of Prof. Roy**: The simulations are running now. HyL model file including the parameters were provided by Marco Frigerio.
+* **Simulações dos sistemas hidraulico e pneumatico**: Estas simulações foram realizadas para o artigo a ser submetido pro FPMC2017.
+* **Primeira versao do artigo pro FPMC2017**:
+* **Validação experimental do sistema hidráulico da YBITU**, com o objetivo de ter um modelo validado para poder projetar e implementar controladores de força e posiçao.
 
-_Some ISSUES_:
-* I have some problems with the visualization of the HyL in the _showmotion visualizer_ that is part of Roy's software. I'm working on that.
+_Problemas encontrados_:
+* Tive os seguintes problemas durante a validação:
+1. As condições iniciais do meu modelo nao acompanham o experimento em tempo real. No meu caso, tanto o modelo como o experimento funcionam ao mesmo tempo e de forma online. Tradicionalmente, tem-se feito uma colheta de dados experimentais primeiro e depois se comparavam com as respostas de simulaçao no computador, de forma offline. Eu preciso, de alguma forma, pegar o primeiro valor das medidas experimentais para alimentar meu modelo online. Tentei varias formas sem obter o resultado desejado, posso até explicar para quem esteja interessado em me ajudar.
+2. A dinamica das pressoes em baixa velocidade nao acompanha o que acontece no experimento. Já em alta velocidade, ambas as dinamicas sao similares.
+3. 
 
 ### EM ANDAMENTO:
-* **HyL model simulations (31/01/2016)**: I will use the responses of this simulations to select the hydraulic components necessary for FC1D experimental tests.
-* **Experimental tests in FC1D (22/02/2016)**: I will test the forces responses with and without using accumulators or high volumetric expansion hoses. Additionally, I need to compare the performance of some controllers in the test bench. 
-* **Testing in the HyL (21/03/2016)**: Using the same components used in FC1D, make the tests in the HyL.
+* **Correçao do artigo FPMC2017**, melhorando a partes dos gráficos e o formato. _Previsao de entrega da proxima versao do artigo:_ 20/04/2017.
+* **Novas simulações do HLS (hydraulic load simulator) e PPS (pneumatic positioning system) interagindo** com a finalidade de escolher os melhores ganhos dos controladores e fazer alguns outros calculos de desempenho para incluir no artigo.
+
+### POR FAZER:
+* **Experimentos de validaçao dos sistemas HLS e PPS na YBITU**.
+* **Mais tests de controle remoto da bancada YBITU** para garantir que eu consiga fazer testes a distância. Precisarei a ajuda de alguem para ficar proximo da bancada para poder ligar/desligar o equipamento e, principalmente, por segurança.
+

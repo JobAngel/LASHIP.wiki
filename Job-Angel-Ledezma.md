@@ -10,10 +10,14 @@ Tive os seguintes problemas durante a validação:
 2. A dinamica das pressoes em baixa velocidade nao acompanha o que acontece no experimento. Já em alta velocidade, ambas as dinamicas sao similares.
 
 ### EM ANDAMENTO:
-* **Correçao do artigo FPMC2017**, melhorando a partes dos gráficos e o formato. _Previsao de entrega da proxima versao do artigo:_ 20/04/2017.
+* **Correçao do artigo FPMC2017**, melhorando a partes dos gráficos e o formato. 
+_Previsao de finalização:_ 21/04/2017
 * **Novas simulações do HLS (hydraulic load simulator) e PPS (pneumatic positioning system) interagindo** com a finalidade de escolher os melhores ganhos dos controladores e fazer alguns outros calculos de desempenho para incluir no artigo.
+_Previsao de finalização:_ 21/04/2017
 
 ### POR FAZER:
 * **Experimentos de validaçao dos sistemas HLS e PPS na YBITU**.
-* **Mais tests de controle remoto da bancada YBITU** para garantir que eu consiga fazer testes a distância. Precisarei a ajuda de alguem para ficar proximo da bancada para poder ligar/desligar o equipamento e, principalmente, por segurança.
+_Previsao de finalização:_ Maio/2017. Experimentos feitos de forma remota com ajuda do Victor (bolsista).
+
+* **Mais tests de controle remoto da bancada YBITU** para garantir que eu consiga fazer testes a distância. Precisarei a ajuda de alguem para ficar proximo da bancada para poder ligar/desligar o equipamento e, principalmente, por segurança. Por enquanto o bolsista será meu suporte principal, mas caso ele nao esteja disponivel precisarei ajuda de outra pessoa.
 
